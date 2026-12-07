@@ -1,5 +1,7 @@
 # Signed prime Lambert sums and independence in arithmetic progressions
 
+The maintained edition is in [lambert-series-and-recurrences/prime-lambert-sums](https://github.com/twinheterodox/lambert-series-and-recurrences/tree/main/prime-lambert-sums). [Read the paper](https://github.com/twinheterodox/lambert-series-and-recurrences/blob/main/prime-lambert-sums/output/pdf/prime-lambert-sums.pdf) or open the collection for its source and verification files.
+
 twinheterodox<br>
 Prepared with Codex
 
